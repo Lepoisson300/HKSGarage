@@ -18,6 +18,10 @@ export const metadata: Metadata = {
 };
 
 // In Next.js 15, `params` in Layout is a Promise.
+export function generateStaticParams() {
+  return [{ lang: 'fr' }, { lang: 'en' }, { lang: 'de' }];
+}
+
 export default async function RootLayout(
   props: {
     children: React.ReactNode;
