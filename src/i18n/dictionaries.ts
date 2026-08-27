@@ -1,4 +1,5 @@
 import 'server-only';
+import modificationsImg from '../../public/modifications.jpg';
 
 const dictionaries = {
   fr: {
@@ -27,7 +28,7 @@ const dictionaries = {
         {
           title: "Modifications & Performances",
           description: "Envie d'une amélioration ? Que ce soit pour de nouvelles jantes, l'installation de combinés filetés (coilovers), ou une ligne d'échappement sport, nous vous conseillons sur les meilleures pièces, réalisons une installation millimétrée et ajustons la géométrie pour des performances optimales.",
-          image: "https://images.unsplash.com/photo-1599408018304-4537703dd28a?q=80&w=2000&auto=format&fit=crop"
+          image: modificationsImg.src
         },
         {
           title: "Diagnostic Avancé",
@@ -102,7 +103,7 @@ const dictionaries = {
         {
           title: "Modifications & Performance",
           description: "Looking for an upgrade? Whether it's new rims, installing coilovers, or a custom exhaust system, we advise you on the best parts, perform a flawless installation, and tune the geometry for optimal track or street performance.",
-          image: "https://images.unsplash.com/photo-1599408018304-4537703dd28a?q=80&w=2000&auto=format&fit=crop"
+          image: modificationsImg.src
         },
         {
           title: "Advanced Diagnostics",
@@ -177,7 +178,7 @@ const dictionaries = {
         {
           title: "Modifikationen & Leistung",
           description: "Möchten Sie ein Upgrade? Ob neue Felgen, der Einbau von Gewindefahrwerken oder eine Sportauspuffanlage – wir beraten Sie zu den besten Teilen, führen den Einbau durch und stimmen die Geometrie ab.",
-          image: "https://images.unsplash.com/photo-1599408018304-4537703dd28a?q=80&w=2000&auto=format&fit=crop"
+          image: modificationsImg.src
         },
         {
           title: "Erweiterte Diagnose",

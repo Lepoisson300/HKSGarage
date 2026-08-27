@@ -1,5 +1,6 @@
 import Link from 'next/link';
 import { Dictionary } from '@/i18n/dictionaries';
+import logoImg from '../../public/logo.png';
 
 export default function Navbar({ dict, currentLang }: { dict: Dictionary, currentLang: string }) {
   return (
@@ -7,7 +8,7 @@ export default function Navbar({ dict, currentLang }: { dict: Dictionary, curren
       <div className="flex items-center gap-3">
         <a href="#" className="block h-12 w-auto">
           <img
-            src="/logo.png"
+            src={logoImg.src}
             alt="HKS Automobiles Logo"
             className="h-full rounded-xs w-auto object-contain"
           />

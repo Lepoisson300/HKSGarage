@@ -1,4 +1,5 @@
 import { Dictionary } from '@/i18n/dictionaries';
+import logoImg from '../../public/logo.png';
 
 const tuningBrands = [
   "BMW", "Audi", "Mercedes-Benz", "Volkswagen", "Porsche",
@@ -33,7 +34,7 @@ export default function Footer({ dict }: { dict: Dictionary }) {
           <div className="mb-12 text-center">
             <a href="#" className="inline-block h-24 w-auto">
               <img
-                src="/logo.png"
+                src={logoImg.src}
                 alt="HKS Automobiles Logo"
                 className="h-full w-auto rounded-2xl object-contain drop-shadow-[0_0_15px_rgba(255,255,255,0.1)]"
               />
