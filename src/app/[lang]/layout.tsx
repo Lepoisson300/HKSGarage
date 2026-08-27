@@ -13,7 +13,7 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Antigravity Garage | Precision. Power. Performance.",
+  title: "HKS Garage | Precision. Power. Performance.",
   description: "High-end auto tuning shop specializing in ECU tuning, custom fabrication, and aero dynamics. Elevate your driving experience.",
 };
 
@@ -29,7 +29,7 @@ export default async function RootLayout(
   }
 ) {
   const params = await props.params;
-  
+
   return (
     <html
       lang={params.lang}
